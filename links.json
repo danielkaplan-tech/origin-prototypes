@@ -142,7 +142,7 @@
           "account": "full_demo",
           "icon": "icons/customize.png?v=26",
           "changes": [
-            "Opens with a short what's new: a card being held and moved, and the nav reordering",
+            "Tips on Home teach it, one at a time: tap and hold the nav, then the cards (later, other pages suggest adding their cards to Home)",
             "Default nav: Home, Spending, Investments and Cash (the high-yield cash account), at most 4",
             "Hold a nav tab or page tab to rearrange: it jiggles, you drag, a tap anywhere keeps the order",
             "Hold any card to move it, hide it or add it to Home, on Home, Spending, Investments, Budget, Credit score, Recurring, Reports, Breakdown, Market watch and Equity",
