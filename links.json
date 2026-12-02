@@ -142,16 +142,16 @@
           "account": "full_demo",
           "icon": "icons/customize.png?v=26",
           "changes": [
+            "Opens with a short what's new: a card being held and moved, and the nav reordering",
             "Default nav: Home, Spending, Investments and Cash (the high-yield cash account), at most 4",
             "Hold a nav tab or page tab to rearrange: it jiggles, you drag, a tap anywhere keeps the order",
-            "Hold any card to move it, hide it or add it to Home; works on Home, Spending, Investments, Budget, Cash and Credit score",
-            "Reports and Breakdown: move and hide cards on the page (they follow the page's filters, so they stay there)",
-            "Edit at the bottom of a page shows how many cards are hidden; hidden cards come back from Edit",
-            "In Edit: frosted glass card actions, Reset to default below the cards, Cancel and Save",
+            "Hold any card to move it, hide it or add it to Home, on Home, Spending, Investments, Budget, Credit score, Recurring, Reports, Breakdown, Market watch and Equity",
+            "Edit page at the bottom of each page shows how many cards are hidden; Reset to default, Cancel and Save",
             "Side menu: your nav pages first, then a line. Hold any row or tap Edit menu to drag pages in and out of the nav, with a Max 4 badge",
-            "Every menu page has the menu button and keeps the bottom nav",
-            "Glass headers and the side menu that slides the screen aside as a rounded card",
-            "Nav labels in Title Case, a touch bigger"
+            "Every menu page keeps the menu button, the bottom nav and the AI button",
+            "Cash shows Raique's latest Cash Account page",
+            "Desktop shows the same Home cards, tab order and menu order you set on your phone",
+            "Glass headers and the side menu that slides the screen aside as a rounded card"
           ]
         }
       ]
