@@ -142,14 +142,16 @@
           "account": "full_demo",
           "icon": "icons/customize.png?v=26",
           "changes": [
-            "Default nav: Home, Investments, Spending and Cash (the high-yield cash account), at most 4",
+            "Default nav: Home, Spending, Investments and Cash (the high-yield cash account), at most 4",
             "Hold a nav tab or page tab to rearrange: it jiggles, you drag, a tap anywhere keeps the order",
             "Hold any card to move it, hide it or add it to Home; works on Home, Spending, Investments, Budget, Cash and Credit score",
-            "Edit at the bottom of a page: frosted glass card actions, then Reset to default, Cancel or Save",
-            "Side menu starts with your nav bar: reorder by handle, add with +, and a Max 4 badge",
-            "Hidden cards come back from Show hidden cards",
+            "Reports and Breakdown: move and hide cards on the page (they follow the page's filters, so they stay there)",
+            "Edit at the bottom of a page shows how many cards are hidden; hidden cards come back from Edit",
+            "In Edit: frosted glass card actions, Reset to default below the cards, Cancel and Save",
+            "Side menu: your nav pages first, then a line. Hold any row or tap Edit menu to drag pages in and out of the nav, with a Max 4 badge",
+            "Every menu page has the menu button and keeps the bottom nav",
             "Glass headers and the side menu that slides the screen aside as a rounded card",
-            "Nav labels in Title Case at 14px"
+            "Nav labels in Title Case, a touch bigger"
           ]
         }
       ]
