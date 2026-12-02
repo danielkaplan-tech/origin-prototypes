@@ -132,10 +132,29 @@
             "Profile avatars become glass circles tinted with each person's colour",
             "Includes the Cash Account page and opening flow"
           ]
+        },
+        {
+          "id": "customize-home-nav",
+          "title": "Product: Customize home, tabs and nav",
+          "note": "Today's Origin, made yours: arrange Home, any page's cards, tabs and the nav bar.",
+          "url": "https://pr-design-customize-hom-20406.demo.useorigin.com/",
+          "added": "2026-12-02T12:00:00-05:00",
+          "account": "full_demo",
+          "icon": "icons/customize.png?v=26",
+          "changes": [
+            "Default nav: Home, Investments, Spending and Cash (the high-yield cash account), at most 4",
+            "Hold a nav tab or page tab to rearrange: it jiggles, you drag, a tap anywhere keeps the order",
+            "Hold any card to move it, hide it or add it to Home; works on Home, Spending, Investments, Budget, Cash and Credit score",
+            "Edit at the bottom of a page: frosted glass card actions, then Reset to default, Cancel or Save",
+            "Side menu starts with your nav bar: reorder by handle, add with +, and a Max 4 badge",
+            "Hidden cards come back from Show hidden cards",
+            "Glass headers and the side menu that slides the screen aside as a rounded card",
+            "Nav labels in Title Case at 14px"
+          ]
         }
       ]
     }
   },
-  "version": 25,
+  "version": 26,
   "footer": []
 }
