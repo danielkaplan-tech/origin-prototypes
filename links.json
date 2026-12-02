@@ -114,10 +114,28 @@
             "Card titles lose their caret, and a View button sits at the bottom of the card",
             "The agents card springs open out of the AI button, like an iOS Control Center tile"
           ]
+        },
+        {
+          "id": "liquid-glass",
+          "title": "Product: Liquid Glass",
+          "note": "Apple's Liquid Glass across today's Origin app, by Raique.",
+          "url": "https://pr-design-glass-20383.demo.useorigin.com/",
+          "added": "2026-12-02T09:00:00-05:00",
+          "account": "full_demo",
+          "icon": "icons/glass.png?v=25",
+          "changes": [
+            "One Liquid Glass material for header buttons, page tabs, the bottom tab bar, the AI button and small pills, taken from Apple's iOS 27 UI Kit",
+            "Content dissolves under the header as the page scrolls (iOS soft scroll edge)",
+            "Tab bar at Apple's sizes, with a selection pill that lifts into clear glass and springs to the tab you tap",
+            "Hold or drag along the tab bar for a small glass lens that magnifies the icons and opens the tab you let go on",
+            "Glass edges bend the content behind them in Chrome; Safari and the app show the same glass without the bending",
+            "Profile avatars become glass circles tinted with each person's colour",
+            "Includes the Cash Account page and opening flow"
+          ]
         }
       ]
     }
   },
-  "version": 24,
+  "version": 25,
   "footer": []
 }
