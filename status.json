@@ -1,10 +1,9 @@
 {
-  "checked": "2026-12-02T20:18:55.215844Z",
+  "checked": "2026-12-03T18:24:02.190992Z",
   "links": {
     "https://pr-design-id-protection-20211.demo.useorigin.com/overview?setupStep=start": {
-      "ok": true,
-      "code": 200,
-      "modified": "2026-12-01T19:36:47+00:00"
+      "ok": false,
+      "code": 0
     },
     "https://pr-daniel-concept-atlas-19970.demo.useorigin.com/atlas-concept": {
       "ok": false,
@@ -19,14 +18,13 @@
       "code": 0
     },
     "https://pr-design-high-yield-sa-20093.demo.useorigin.com/": {
-      "ok": true,
-      "code": 200,
-      "modified": "2026-12-01T16:45:03+00:00"
+      "ok": false,
+      "code": 0
     },
     "https://pr-design-atlas-nav-ai-20321.demo.useorigin.com/": {
       "ok": true,
       "code": 200,
-      "modified": "2026-12-02T15:19:07+00:00"
+      "modified": "2026-12-02T20:28:25+00:00"
     },
     "https://pr-design-glass-20383.demo.useorigin.com/": {
       "ok": true,
@@ -36,7 +34,7 @@
     "https://pr-design-customize-hom-20406.demo.useorigin.com/": {
       "ok": true,
       "code": 200,
-      "modified": "2026-12-02T19:50:41+00:00"
+      "modified": "2026-12-03T17:31:35+00:00"
     }
   }
 }
