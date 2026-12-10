@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08T23:59:57.614744Z",
+  "checked": "2026-12-10T01:19:00.490493Z",
   "links": {
     "https://pr-design-id-protection-20211.demo.useorigin.com/overview?setupStep=start": {
       "ok": false,
@@ -30,9 +30,8 @@
       "code": 0
     },
     "https://pr-design-customize-hom-20406.demo.useorigin.com/": {
-      "ok": true,
-      "code": 200,
-      "modified": "2026-12-08T15:37:45+00:00"
+      "ok": false,
+      "code": 0
     }
   }
 }
